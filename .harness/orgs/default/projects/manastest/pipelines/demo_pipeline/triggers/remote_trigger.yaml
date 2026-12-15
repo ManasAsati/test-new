@@ -1,0 +1,26 @@
+trigger:
+  name: remote trigger
+  identifier: remote_trigger
+  enabled: true
+  stagesToExecute: []
+  description: ""
+  tags: {}
+  encryptedWebhookSecretIdentifier: ""
+  orgIdentifier: default
+  projectIdentifier: manastest
+  pipelineIdentifier: demo_pipeline
+  source:
+    type: Webhook
+    pollInterval: "0"
+    webhookId: ""
+    spec:
+      type: Github
+      spec:
+        type: Push
+        spec:
+          connectorRef: connector_Github_01b0
+          autoAbortPreviousExecutions: true
+          payloadConditions: []
+          headerConditions: []
+          repoName: test-new
+          actions: []
