@@ -1,0 +1,20 @@
+trigger:
+  name: trigger_Github_c06d
+  identifier: trigger_Github_c06d
+  tags: {}
+  orgIdentifier: default
+  projectIdentifier: remote_triggers
+  pipelineIdentifier: unified_demo_pipeline
+  enabled: true
+  pipelineBranchName: <+trigger.branch>
+  source:
+    type: Webhook
+    spec:
+      type: Github
+      spec:
+        spec:
+          connectorRef: manasgithubpersonalconnector
+          repoName: test-new
+          autoAbortPreviousExecutions: false
+          actions: []
+        type: Push
