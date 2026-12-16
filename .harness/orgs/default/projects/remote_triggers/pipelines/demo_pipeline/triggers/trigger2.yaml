@@ -24,4 +24,4 @@ trigger:
           headerConditions: []
           repoName: test-new
           actions: []
-  pipelineBranchName: <+trigger.branch>
+  pipelineBranchName: master
