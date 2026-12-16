@@ -1,0 +1,27 @@
+trigger:
+  name: triggerdemo1
+  identifier: triggerdemo1
+  enabled: true
+  stagesToExecute: []
+  description: ""
+  tags: {}
+  encryptedWebhookSecretIdentifier: ""
+  orgIdentifier: default
+  projectIdentifier: remote_triggers
+  pipelineIdentifier: demo_pipeline
+  source:
+    type: Webhook
+    pollInterval: "0"
+    webhookId: ""
+    spec:
+      type: Github
+      spec:
+        type: Push
+        spec:
+          connectorRef: manasgithubpersonalconnector
+          autoAbortPreviousExecutions: false
+          payloadConditions: []
+          headerConditions: []
+          repoName: test-new
+          actions: []
+  pipelineBranchName: <+trigger.branch>
