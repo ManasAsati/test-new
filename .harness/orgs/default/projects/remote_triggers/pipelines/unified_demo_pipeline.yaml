@@ -1,0 +1,9 @@
+pipeline:
+  stages:
+    - name: s1
+      id: s1
+      steps:
+        - name: st1
+          run:
+            script: echo hi
+          id: st1
