@@ -22,6 +22,6 @@ trigger:
           autoAbortPreviousExecutions: false
           payloadConditions: []
           headerConditions: []
-          repoName: demo
+          repoName: test-new
           actions: []
   pipelineBranchName: <+trigger.branch>
