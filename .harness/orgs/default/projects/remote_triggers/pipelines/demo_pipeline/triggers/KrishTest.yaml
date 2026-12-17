@@ -1,7 +1,7 @@
 trigger:
   name: KrishTest
   identifier: KrishTest
-  enabled: true
+  enabled: false
   stagesToExecute: []
   description: ""
   tags: {}
