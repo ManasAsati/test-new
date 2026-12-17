@@ -6,7 +6,7 @@ trigger:
   projectIdentifier: remote_triggers
   pipelineIdentifier: unified_demo_pipeline
   enabled: true
-  pipelineBranchName: <+trigger.branch>
+  pipelineBranchName: main
   source:
     type: Webhook
     spec:
