@@ -1,0 +1,17 @@
+trigger:
+  name: cron1
+  identifier: cron1
+  enabled: true
+  stagesToExecute: []
+  tags: {}
+  orgIdentifier: default
+  projectIdentifier: remote_triggers
+  pipelineIdentifier: demo_pipeline
+  source:
+    type: Scheduled
+    spec:
+      type: Cron
+      spec:
+        expression: 0 1 1 1/1 *
+        type: UNIX
+  pipelineBranchName: main
