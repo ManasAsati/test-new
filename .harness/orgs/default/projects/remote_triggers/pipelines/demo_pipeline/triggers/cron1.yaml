@@ -12,6 +12,6 @@ trigger:
     spec:
       type: Cron
       spec:
-        expression: 0 1 1 1/1 *
+        expression: 0 2 1 1/1 *
         type: UNIX
   pipelineBranchName: main
