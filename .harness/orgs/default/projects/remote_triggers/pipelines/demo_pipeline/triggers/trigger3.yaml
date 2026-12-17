@@ -1,7 +1,7 @@
 trigger:
   name: trigger3
   identifier: trigger3
-  enabled: true
+  enabled: false
   stagesToExecute: []
   description: ""
   tags: {}
